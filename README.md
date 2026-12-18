@@ -1,12 +1,22 @@
-# Awesome-Digital-Workplace-Intranet
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Digital Workplace &amp; Intranet Banner" width="100%" />
+</p>
 
-## Top Digital Workplace & Intranet Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Digital-Workplace-Intranet/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Digital-Workplace-Intranet?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Digital-Workplace-Intranet/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🌐 Awesome Digital Workplace & Intranet
 
+## 🚀 Top Digital Workplace, Employee Experience & Intranet Ecosystem
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+**Curated Directory of SaaS/Commercial Intranet Platforms & Open-Source Self-Hosted Knowledge Hubs**  
 
-*Focused on Employee Experience Platforms, Internal Knowledge Wikis, Enterprise Social Networks, Team Collaboration Hubs & Sovereign Digital Workplaces*  
+*Focused on Employee Experience Platforms (EXP), Internal Knowledge Wikis, Enterprise Social Networks, Team Collaboration Hubs, Digital Adoption, and Sovereign Digital Workplaces.*
 
 **Last updated: December 2026**
 
@@ -28,15 +38,15 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
 
 
@@ -63,140 +73,105 @@ The sector exhibits a **dual market structure**: **highly concentrated** at the 
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
+Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.
 
-
-- **[Nextcloud Hub](https://github.com)**  
-
-  Flagship self-hosted open-source digital workplace uniting file sync/share, Nextcloud Talk video/chat, Nextcloud Office, Groupware (mail/calendar/contacts), Deck boards, and Collectives wikis.
-
-
-
-- **[Outline](https://github.com)**  
-
-  Fast, collaborative, modern open-source team knowledge base and company wiki built with React and Node.js featuring real-time multiplayer editing, slash commands, and SSO integration.
-
-
-
-- **[AppFlowy](https://github.com)**  
-
-  Leading open-source, privacy-first Notion alternative built with Flutter and Rust offering block-based documents, relational databases, Kanban boards, and local/self-hosted control.
-
-
-
-- **[AFFiNE](https://github.com)**  
-
+- **[AFFiNE](https://github.com/toeverything/AFFiNE)** [![GitHub Stars](https://img.shields.io/github/stars/toeverything/AFFiNE?style=social&color=white)](https://github.com/toeverything/AFFiNE/stargazers)  
   Open-source, local-first all-in-one knowledge workspace merging Notion-style docs, Airtable-like databases, and Miro-style infinite whiteboards into a unified intranet canvas.
 
+- **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub Stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
+  Leading open-source, privacy-first Notion alternative built with Flutter and Rust offering block-based documents, relational databases, Kanban boards, and local/self-hosted control.
 
+- **[Plane](https://github.com/makeplane/plane)** [![GitHub Stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+  Open-source work management and team coordination workspace providing Kanban boards, project cycles, modules, and shared pages to keep cross-functional teams aligned.
 
-- **[Docmost](https://github.com)**  
+- **[Odoo Community Edition](https://github.com/odoo/odoo)** [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  All-in-one open-source business suite bundling internal employee directories, team chat, notes, and department portals.
 
-  Open-source collaborative wiki and documentation platform featuring real-time multiplayer editing, nested spaces, permissions management, and diagramming support.
-
-
-
-- **[BookStack](https://github.com)**  
-
-  Simple, self-hosted, opinionated open-source wiki and internal documentation platform organizing company knowledge intuitively into Shelves, Books, Chapters, and Pages.
-
-
-
-- **[Wiki.js](https://github.com)**  
-
-  Modern, lightweight, powerful open-source wiki engine built on Node.js supporting Markdown, visual editors, Git bi-directional sync, and dozens of authentication providers.
-
-
-
-- **[XWiki](https://github.com)**  
-
-  Enterprise-grade open-source structured wiki and intranet platform featuring granular access rights, collaborative page editing, and hundreds of intranet extensions.
-
-
-
-- **[HumHub](https://github.com)**  
-
-  Flexible, open-source social network and intranet kit built with PHP/Yii enabling organizations to create custom internal spaces, activity streams, employee directories, and wikis.
-
-
-
-- **[Elgg](https://github.com)**  
-
-  Mature, open-source social networking engine providing the core building blocks for internal enterprise communities, activity feeds, blogs, and file sharing.
-
-
-
-- **[Mattermost](https://github.com)**  
-
-  High-security, open-source collaboration and messaging hub built for technical and operational teams featuring channels, playbooks, audio calls, and self-hosted/air-gapped deployment.
-
-
-
-- **[Rocket.Chat](https://github.com)**  
-
-  Comprehensive open-source team communications platform offering persistent chat channels, video conferencing, omnichannel messaging, and strict data sovereignty.
-
-
-
-- **[Zulip](https://github.com)**  
-
-  Open-source team chat and workplace hub distinguished by its unique topic-based threading model that keeps asynchronous internal discussions organized at scale.
-
-
-
-- **[Element / Matrix (`matrix-org/synapse`)](https://github.com)**  
-
-  Open-source, decentralized, end-to-end encrypted communication and collaboration client built on the Matrix protocol for sovereign internal workplace messaging.
-
-
-
-- **[Collabora Online](https://github.com)**  
-
-  Enterprise-ready open-source cloud office suite based on LibreOffice enabling real-time collaborative editing of documents, spreadsheets, and presentations inside intranets.
-
-
-
-- **[ONLYOFFICE Docs](https://github.com)**  
-
-  Self-hosted open-source collaborative office suite providing high DOCX/XLSX/PPTX fidelity and seamless integration into Nextcloud, OwnCloud, and HumHub intranets.
-
-
-
-- **[OwnCloud Infinite Scale (`owncloud/ocis`)](https://github.com)**  
-
-  Cloud-native open-source file sync, share, and content collaboration platform written in Go without legacy database bottlenecks.
-
-
-
-- **[WordPress (with Intranet / BuddyPress Ecosystem)](https://github.com)**  
-
-  Ubiquitous open-source CMS frequently deployed with BuddyPress and SSO plugins to power customizable corporate news portals, policy hubs, and employee intranets.
-
-
-
-- **[Discourse](https://github.com)**  
-
+- **[Discourse](https://github.com/discourse/discourse)** [![GitHub Stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
   Modern open-source community forum and long-form discussion platform widely used internally by distributed organizations for company-wide Q&A, RFCs, and knowledge sharing.
 
+- **[SiYuan](https://github.com/siyuan-note/siyuan)** [![GitHub Stars](https://img.shields.io/github/stars/siyuan-note/siyuan?style=social&color=white)](https://github.com/siyuan-note/siyuan/stargazers)  
+  Local-first, privacy-focused personal and team knowledge management system supporting bidirectional links, block references, and self-hosted sync.
+
+- **[Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)** [![GitHub Stars](https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=social&color=white)](https://github.com/RocketChat/Rocket.Chat/stargazers)  
+  Comprehensive open-source team communications platform offering persistent chat channels, video conferencing, omnichannel messaging, and strict data sovereignty.
+
+- **[Outline](https://github.com/outline/outline)** [![GitHub Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+  Fast, collaborative, modern open-source team knowledge base and company wiki built with React and Node.js featuring real-time multiplayer editing, slash commands, and SSO integration.
+
+- **[Mattermost](https://github.com/mattermost/mattermost)** [![GitHub Stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers)  
+  High-security, open-source collaboration and messaging hub built for technical and operational teams featuring channels, playbooks, audio calls, and self-hosted/air-gapped deployment.
+
+- **[Nextcloud Hub](https://github.com/nextcloud/server)** [![GitHub Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
+  Flagship self-hosted open-source digital workplace uniting file sync/share, Nextcloud Talk video/chat, Nextcloud Office, Groupware (mail/calendar/contacts), Deck boards, and Collectives wikis.
+
+- **[Wiki.js](https://github.com/requarks/wiki)** [![GitHub Stars](https://img.shields.io/github/stars/requarks/wiki?style=social&color=white)](https://github.com/requarks/wiki/stargazers)  
+  Modern, lightweight, powerful open-source wiki engine built on Node.js supporting Markdown, visual editors, Git bi-directional sync, and dozens of authentication providers.
+
+- **[Huly](https://github.com/hcengineering/platform)** [![GitHub Stars](https://img.shields.io/github/stars/hcengineering/platform?style=social&color=white)](https://github.com/hcengineering/platform/stargazers)  
+  All-in-one open-source workplace platform unifying team chat, virtual office, project tracking, documents, and HR/CRM workflows.
+
+- **[Zulip](https://github.com/zulip/zulip)** [![GitHub Stars](https://img.shields.io/github/stars/zulip/zulip?style=social&color=white)](https://github.com/zulip/zulip/stargazers)  
+  Open-source team chat and workplace hub distinguished by its unique topic-based threading model that keeps asynchronous internal discussions organized at scale.
+
+- **[Docmost](https://github.com/docmost/docmost)** [![GitHub Stars](https://img.shields.io/github/stars/docmost/docmost?style=social&color=white)](https://github.com/docmost/docmost/stargazers)  
+  Open-source collaborative wiki and documentation platform featuring real-time multiplayer editing, nested spaces, permissions management, and diagramming support.
+
+- **[WordPress (with Intranet / BuddyPress Ecosystem)](https://github.com/WordPress/WordPress)** [![GitHub Stars](https://img.shields.io/github/stars/WordPress/WordPress?style=social&color=white)](https://github.com/WordPress/WordPress/stargazers)  
+  Ubiquitous open-source CMS frequently deployed with BuddyPress and SSO plugins to power customizable corporate news portals, policy hubs, and employee intranets.
+
+- **[BookStack](https://github.com/BookStackApp/BookStack)** [![GitHub Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+  Simple, self-hosted, opinionated open-source wiki and internal documentation platform organizing company knowledge intuitively into Shelves, Books, Chapters, and Pages.
+
+- **[OpenProject](https://github.com/opf/openproject)** [![GitHub Stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
+  Leading open-source project and portfolio management platform with team wikis, meeting agendas, Gantt charts, and enterprise intranet collaboration.
+
+- **[Anytype](https://github.com/anyproto/anytype-ts)** [![GitHub Stars](https://img.shields.io/github/stars/anyproto/anytype-ts?style=social&color=white)](https://github.com/anyproto/anytype-ts/stargazers)  
+  Local-first, peer-to-peer encrypted knowledge graph and workspace for building structured internal wikis and team directories.
+
+- **[CryptPad](https://github.com/cryptpad/cryptpad)** [![GitHub Stars](https://img.shields.io/github/stars/cryptpad/cryptpad?style=social&color=white)](https://github.com/cryptpad/cryptpad/stargazers)  
+  End-to-end encrypted, zero-knowledge open-source collaboration suite featuring rich text, spreadsheets, Kanban, and forms.
+
+- **[ONLYOFFICE Docs](https://github.com/ONLYOFFICE/DocumentServer)** [![GitHub Stars](https://img.shields.io/github/stars/ONLYOFFICE/DocumentServer?style=social&color=white)](https://github.com/ONLYOFFICE/DocumentServer/stargazers)  
+  Self-hosted open-source collaborative office suite providing high DOCX/XLSX/PPTX fidelity and seamless integration into Nextcloud, OwnCloud, and HumHub intranets.
+
+- **[HumHub](https://github.com/humhub/humhub)** [![GitHub Stars](https://img.shields.io/github/stars/humhub/humhub?style=social&color=white)](https://github.com/humhub/humhub/stargazers)  
+  Flexible, open-source social network and intranet kit built with PHP/Yii enabling organizations to create custom internal spaces, activity streams, employee directories, and wikis.
+
+- **[Element / Matrix (`element-hq/synapse`)](https://github.com/element-hq/synapse)** [![GitHub Stars](https://img.shields.io/github/stars/element-hq/synapse?style=social&color=white)](https://github.com/element-hq/synapse/stargazers)  
+  Open-source, decentralized, end-to-end encrypted communication and collaboration server built on the Matrix protocol for sovereign internal workplace messaging.
+
+- **[Collabora Online](https://github.com/CollaboraOnline/online)** [![GitHub Stars](https://img.shields.io/github/stars/CollaboraOnline/online?style=social&color=white)](https://github.com/CollaboraOnline/online/stargazers)  
+  Enterprise-ready open-source cloud office suite based on LibreOffice enabling real-time collaborative editing of documents, spreadsheets, and presentations inside intranets.
+
+- **[TriliumNext Notes](https://github.com/TriliumNext/Notes)** [![GitHub Stars](https://img.shields.io/github/stars/TriliumNext/Notes?style=social&color=white)](https://github.com/TriliumNext/Notes/stargazers)  
+  Hierarchical note-taking and personal/team knowledge base application supporting scripting, relation maps, and self-hosted sync.
+
+- **[OwnCloud Infinite Scale (`owncloud/ocis`)](https://github.com/owncloud/ocis)** [![GitHub Stars](https://img.shields.io/github/stars/owncloud/ocis?style=social&color=white)](https://github.com/owncloud/ocis/stargazers)  
+  Cloud-native open-source file sync, share, and content collaboration platform written in Go without legacy database bottlenecks.
+
+- **[Elgg](https://github.com/Elgg/Elgg)** [![GitHub Stars](https://img.shields.io/github/stars/Elgg/Elgg?style=social&color=white)](https://github.com/Elgg/Elgg/stargazers)  
+  Mature, open-source social networking engine providing the core building blocks for internal enterprise communities, activity feeds, blogs, and file sharing.
+
+- **[XWiki](https://github.com/xwiki/xwiki-platform)** [![GitHub Stars](https://img.shields.io/github/stars/xwiki/xwiki-platform?style=social&color=white)](https://github.com/xwiki/xwiki-platform/stargazers)  
+  Enterprise-grade open-source structured wiki and intranet platform featuring granular access rights, collaborative page editing, and hundreds of intranet extensions.
+
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  Open-source Human Resource Management (HRM) portal offering employee directories, leave tracking, performance reviews, and company announcements.
 
 
-- **[Focalboard / Plane](https://github.com)**  
+## ⭐ Star History
 
-  Open-source work management and team coordination workspaces providing Kanban boards, project cycles, and shared pages to keep cross-functional teams aligned.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Digital-Workplace-Intranet&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Digital-Workplace-Intranet&type=date&legend=top-left)
 
+## 💖 Support
 
+Thank you for exploring **Awesome Digital Workplace & Intranet**! 🙏 If you found this curated list helpful:
 
-### Additional Strong Open-Source Options
+- ⭐ **Star** this repository on GitHub
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your team, IT architects, and internal comms community
 
-
-
-- **[SiYuan](https://github.com)** — Local-first, privacy-focused personal and team knowledge management system supporting bidirectional links, block references, and self-hosted sync.
-
-- **[Anytype](https://github.com)** — Local-first, peer-to-peer encrypted knowledge graph and workspace for building structured internal wikis and team directories.
-
-- **[CryptPad](https://github.com)** — End-to-end encrypted, zero-knowledge open-source collaboration suite featuring rich text, spreadsheets, Kanban, and forms.
-
-- **[OrangeHRM](https://github.com)** — Open-source Human Resource Management (HRM) portal offering employee directories, leave tracking, performance reviews, and company announcements.
-
-- **[Odoo Community Edition (Discuss, Knowledge & Employees)](https://github.com)** — All-in-one open-source business suite bundling internal employee directories, team chat, notes, and department portals.
+☕ **Buy me a coffee:** [Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
