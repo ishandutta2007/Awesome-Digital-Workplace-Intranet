@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[SAP Build Work Zone](https://sap.com)**  
-
-  Enterprise digital workplace solution combining business application integration, guided employee onboarding, knowledge management, and personalized intranet workspaces across SAP and third-party systems.
-
-
-
-- **[Simpplr](https://simpplr.com)**  
-
-  AI-powered employee experience and modern intranet platform offering personalized internal news feeds, employee listening surveys, automated content governance, and smart search.
-
-
-
-- **[Workvivo (by Zoom)](https://workvivo.com)**  
-
-  Employee communication and engagement platform featuring social activity feeds, company podcasts/livestreams, peer recognition shout-outs, and unified intranet portals.
-
-
-
-- **[Unily](https://unily.com)**  
-
-  Enterprise digital workplace suite engineered for global organizations with multi-language publishing, targeted employee journeys, social collaboration, and Microsoft 365 integration.
-
-
-
-- **[Staffbase](https://staffbase.com)**  
-
-  Employee communications platform uniting branded mobile employee apps, multi-channel intranets, internal email newsletters, and frontline worker engagement tools.
-
-
-
-- **[LumApps](https://lumapps.com)**  
-
-  Cloud intranet and employee experience platform tightly integrated with Google Workspace and Microsoft 365 to deliver personalized news, communities, and knowledge hubs.
-
-
-
-- **[Igloo Software](https://igloosoftware.com)**  
-
-  Digital workplace and intranet solution built to connect desk-based and frontline employees through centralized document repositories, team rooms, and company-wide announcements.
-
-
-
-- **[Happeo](https://happeo.com)**  
-
-  Social intranet and knowledge management platform designed for fast-growing companies using Google Workspace, combining federated search, channels, and customizable intranet pages.
-
-
-
-- **[Interact Software](https://interactsoftware.com)**  
-
-  Enterprise intranet software offering AI-assisted content creation, mandatory policy acknowledgments, people directories, and targeted internal communications.
-
-
-
-- **[Notion](https://notion.so)**  
-
-  All-in-one connected workspace blending collaborative wikis, relational databases, SOP documentation, project trackers, and AI search as a modern company intranet.
+| Product | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[SAP Build Work Zone](https://sap.com)** | Enterprise digital workplace solution combining business application integration, guided employee onboarding, knowledge management, and personalized intranet workspaces across SAP and third-party systems. | Quote-based via SAP BTP (CPEA / Pay-As-You-Go; billed per Active User / Connection) | 30-day basic trial; SAP BTP Free Tier service plan (Standard Edition) for test/non-production business sites under PAYG/CPEA |
+| **[Simpplr](https://simpplr.com)** | AI-powered employee experience and modern intranet platform offering personalized internal news feeds, employee listening surveys, automated content governance, and smart search. | Quote-based (typically 100+ user minimum; volume discounts at 500+ users) | 14-day free trial (case-by-case via sales/demo; no permanent free tier) |
+| **[Workvivo (by Zoom)](https://workvivo.com)** | Employee communication and engagement platform featuring social activity feeds, company podcasts/livestreams, peer recognition shout-outs, and unified intranet portals. | ~$20,000/year (~$80/user/year baseline, custom enterprise contracts) | No free tier or self-serve trial; guided product demo only |
+| **[Unily](https://unily.com)** | Enterprise digital workplace suite engineered for global organizations with multi-language publishing, targeted employee journeys, social collaboration, and Microsoft 365 integration. | ~$5–$15/employee/month (custom quote + onboarding/setup fees, 1,000+ users) | No self-serve free trial; structured Proof of Concept (PoC) or demo via sales |
+| **[Staffbase](https://staffbase.com)** | Employee communications platform uniting branded mobile employee apps, multi-channel intranets, internal email newsletters, and frontline worker engagement tools. | ~$2,000–$3,500+/month (quote-based by total users & channels) | No free tier or self-serve trial; live product demo only |
+| **[LumApps](https://lumapps.com)** | Cloud intranet and employee experience platform tightly integrated with Google Workspace and Microsoft 365 to deliver personalized news, communities, and knowledge hubs. | Quote-based (custom enterprise pricing by user count & features) | No free tier or free trial; scheduled demo / guided pilot via sales |
+| **[Igloo Software](https://igloosoftware.com)** | Digital workplace and intranet solution built to connect desk-based and frontline employees through centralized document repositories, team rooms, and company-wide announcements. | ~$599/month (basic tier; scales by user tiers, storage & modules) | No free tier or self-serve trial; free guided demo via sales |
+| **[Happeo](https://happeo.com)** | Social intranet and knowledge management platform designed for fast-growing companies using Google Workspace, combining federated search, channels, and customizable intranet pages. | Quote-based (Starter, Growth, Enterprise; annual contracts) | 14-day free trial (core features; no permanent free tier) |
+| **[Interact Software](https://interactsoftware.com)** | Enterprise intranet software offering AI-assisted content creation, mandatory policy acknowledgments, people directories, and targeted internal communications. | Quote-based (annual contract by workforce size & scope) | No free tier or self-serve trial; request-a-demo only |
+| **[Notion](https://notion.so)** | All-in-one connected workspace blending collaborative wikis, relational databases, SOP documentation, project trackers, and AI search as a modern company intranet. | $10/member/month (Plus, billed annually) or $12/member/month (monthly) | Forever Free: unlimited blocks solo, 1,000-block limit for shared workspaces, 5 MB file upload, 7-day page history, up to 10 guests |
 
 
 
